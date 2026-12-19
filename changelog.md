@@ -1,3 +1,20 @@
+# Trollkin V3.6.2
+
+## Changelog:
+
+- added a message with links to my discord and the GitHub issue page, when loading into the Fetchr world
+
+### Rebalancing:
+
+- netherstar recipe is now cheaper and shows a warning.
+- skeleton skull recipe now gives you 4 skulls instead of 1.
+- soul sand and soul soil recipes now give 6 blocks instead of 4.
+- sulfur cube bucket now only requiers a sulfur block and a slime ball instead of potent sulfur and slime block.
+- sulfur spike recipe now gives 2 spikes instead of 1.
+- wither skeleton skull recipe now only requires 4 of any coal (coal or charcoal) instead of 8 coal.
+- the blindness effect from the trollkin god punishment now only lasts 5 minutes instead of 20.
+- now only about half of the items have a trollkin item model and name applied to them, when the trollkin god punishment is being dealt.
+
 # Trollkin V3.6.1
 
 ## Compatibility
