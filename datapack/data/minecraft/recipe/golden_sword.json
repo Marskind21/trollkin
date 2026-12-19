@@ -5,10 +5,16 @@
 		"2": "minecraft:stick"
 	},
 	"pattern": [
-		"11",
-		"12",
-		" 2"
+		"1",
+		"1",
+		"2"
 	],
-	"result": "minecraft:golden_sword",
+	"result": {
+		"id": "minecraft:golden_axe",
+		"components": {
+			"minecraft:item_name": { "translate": "item.minecraft.golden_sword" },
+			"minecraft:item_model": "minecraft:golden_sword"
+		}
+	},
 	"category": "equipment"
 }

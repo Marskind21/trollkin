@@ -5,10 +5,16 @@
 		"2": "minecraft:stick"
 	},
 	"pattern": [
-		"11",
-		"12",
-		" 2"
+		"1",
+		"1",
+		"2"
 	],
-	"result": "minecraft:copper_sword",
+	"result": {
+		"id": "minecraft:copper_axe",
+		"components": {
+			"minecraft:item_name": { "translate": "item.minecraft.copper_sword" },
+			"minecraft:item_model": "minecraft:copper_sword"
+		}
+	},
 	"category": "equipment"
 }

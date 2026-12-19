@@ -5,10 +5,16 @@
 		"2": "minecraft:stick"
 	},
 	"pattern": [
-		"1",
-		"1",
-		"2"
+		"11",
+		"12",
+		" 2"
 	],
-	"result": "minecraft:stone_axe",
+	"result": {
+		"id": "minecraft:stone_sword",
+		"components": {
+			"minecraft:item_name": { "translate": "item.minecraft.stone_axe" },
+			"minecraft:item_model": "minecraft:stone_axe"
+		}
+	},
 	"category": "equipment"
 }

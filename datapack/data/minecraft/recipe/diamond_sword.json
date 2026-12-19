@@ -5,10 +5,16 @@
 		"2": "minecraft:stick"
 	},
 	"pattern": [
-		"11",
-		"12",
-		" 2"
+		"1",
+		"1",
+		"2"
 	],
-	"result": "minecraft:diamond_sword",
+	"result": {
+		"id": "minecraft:diamond_axe",
+		"components": {
+			"minecraft:item_name": { "translate": "item.minecraft.diamond_sword" },
+			"minecraft:item_model": "minecraft:diamond_sword"
+		}
+	},
 	"category": "equipment"
 }

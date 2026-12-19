@@ -5,10 +5,16 @@
 		"2": "minecraft:stick"
 	},
 	"pattern": [
-		"1",
-		"1",
-		"2"
+		"11",
+		"12",
+		" 2"
 	],
-	"result": "minecraft:iron_axe",
+	"result": {
+		"id": "minecraft:iron_sword",
+		"components": {
+			"minecraft:item_name": { "translate": "item.minecraft.iron_axe" },
+			"minecraft:item_model": "minecraft:iron_axe"
+		}
+	},
 	"category": "equipment"
 }

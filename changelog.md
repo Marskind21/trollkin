@@ -3,6 +3,7 @@
 ## Changelog:
 
 - added a message with links to my discord and the GitHub issue page, when loading into the Fetchr world
+- swapped the axe and sword recipies back
 
 ### Rebalancing:
 

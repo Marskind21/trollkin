@@ -5,10 +5,16 @@
 		"2": "minecraft:stick"
 	},
 	"pattern": [
-		"1",
-		"1",
-		"2"
+		"11",
+		"12",
+		" 2"
 	],
-	"result": "minecraft:wooden_axe",
+	"result": {
+		"id": "minecraft:wooden_sword",
+		"components": {
+			"minecraft:item_name": { "translate": "item.minecraft.wooden_axe" },
+			"minecraft:item_model": "minecraft:wooden_axe"
+		}
+	},
 	"category": "equipment"
 }
