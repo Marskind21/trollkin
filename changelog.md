@@ -4,6 +4,7 @@
 
 - added a message with links to my discord and the GitHub issue page, when loading into the Fetchr world
 - swapped the axe and sword recipies back
+- changed loottable for scraping netherrack (7/20 for quartz; 5/20 for 1-4 gold nuggets; 4/20 for rotten flesh; 4/20 for netherite scrap)
 
 ### Rebalancing:
 

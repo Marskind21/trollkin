@@ -5,20 +5,31 @@
 			"entries": [
 				{
 					"type": "minecraft:item",
-					"name": "minecraft:quartz"
-				}
-			]
-		},
-		{
-			"rolls": 1,
-			"entries": [
+					"name": "minecraft:quartz",
+					"weight": 7
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:gold_nugget",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 4
+						}
+					},
+					"weight": 5
+				},
 				{
 					"type": "minecraft:item",
 					"name": "minecraft:netherite_scrap",
-					"condition": {
-						"type": "minecraft:random_chance",
-						"chance": 0.2
-					}
+					"weight": 4
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:rotten_flesh",
+					"weight": 4
 				}
 			]
 		}
