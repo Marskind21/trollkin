@@ -17,3 +17,6 @@ execute on vehicle if entity @s[type=breeze_wind_charge,tag=trollkin_v3.breeze_c
 scoreboard players enable @s trollkin_v3.real_size
 execute if score @s trollkin_v3.real_size matches 1.. run function trollkin_v3:real_scale/change_scale
 execute unless data entity @s attributes[{modifiers:[{id:"trollkin_v3:real_scale"}]}] run function trollkin_v3:real_scale/apply_scale
+
+#post effects
+execute if score @s trollkin_v3.post_effect matches 1.. run function trollkin_v3:post_effect/disapate

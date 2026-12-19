@@ -24,5 +24,8 @@ scoreboard objectives add trollkin_v3.state dummy
 scoreboard players set pack_enabled trollkin_v3.state 0
 function trollkin_v3:fetchr/other/item_pool_changed
 
+scoreboard objectives add trollkin_v3.post_effect dummy
+scoreboard players set random trollkin_v3.post_effect 0
+
 #disable structure override
 #schedule function trollkin_v3:fetchr/place_indestructible_blocks 5s
