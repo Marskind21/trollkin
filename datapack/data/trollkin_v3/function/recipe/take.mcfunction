@@ -74,3 +74,5 @@ recipe take @s trollkin_v3:pride_chestplate
 recipe take @s trollkin_v3:pride_leggings
 recipe take @s trollkin_v3:pride_boots
 recipe take @s trollkin_v3:pride_shield
+recipe take @s trollkin_v3:music_disc_pigstep
+recipe take @s trollkin_v3:music_disc_bounce

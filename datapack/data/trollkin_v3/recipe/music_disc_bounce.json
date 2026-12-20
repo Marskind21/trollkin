@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"key": {
+		"1": "#trollkin_v3:black_music_disc",
+		"2": "minecraft:gunpowder",
+		"3": "minecraft:polished_sulfur"
+	},
+	"pattern": [
+		" 2 ",
+		"313",
+		" 3 "
+	],
+	"result": "minecraft:music_disc_bounce"
+}
