@@ -16,12 +16,12 @@
 		"count": 1,
 		"components": {
 			"minecraft:item_model": "trollkin_v3:yeeter",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.tnt_yeeter"
-            },
-            "minecraft:custom_data": {
-                "item": "tnt_yeeter"
-            },
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.tnt_yeeter"
+			},
+			"minecraft:custom_data": {
+				"item": "tnt_yeeter"
+			},
 			"minecraft:entity_data": {
 				"id": "minecraft:tnt"
 			}

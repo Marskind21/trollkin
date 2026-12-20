@@ -16,12 +16,12 @@
 		"count": 1,
 		"components": {
 			"minecraft:item_model": "trollkin_v3:leaf_collection",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.leaf_collection"
-            },
-            "minecraft:custom_data": {
-                "item": "leaf_collection"
-            }
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.leaf_collection"
+			},
+			"minecraft:custom_data": {
+				"item": "leaf_collection"
+			}
 		}
 	},
 	"group": "collections"

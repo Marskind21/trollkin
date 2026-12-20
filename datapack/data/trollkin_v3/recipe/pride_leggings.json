@@ -13,12 +13,12 @@
 		"id": "minecraft:netherite_leggings",
 		"components": {
 			"minecraft:item_model": "trollkin_v3:pride_leggings",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.pride_leggings"
-            },
-            "minecraft:custom_data": {
-                "item": "pride_leggings"
-            },
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.pride_leggings"
+			},
+			"minecraft:custom_data": {
+				"item": "pride_leggings"
+			},
 			"minecraft:equippable": {
 				"slot": "legs",
 				"asset_id": "trollkin_v3:pride"

@@ -12,12 +12,12 @@
 		"id": "minecraft:netherite_boots",
 		"components": {
 			"minecraft:item_model": "trollkin_v3:pride_boots",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.pride_boots"
-            },
-            "minecraft:custom_data": {
-                "item": "pride_boots"
-            },
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.pride_boots"
+			},
+			"minecraft:custom_data": {
+				"item": "pride_boots"
+			},
 			"minecraft:equippable": {
 				"slot": "feet",
 				"asset_id": "trollkin_v3:pride"

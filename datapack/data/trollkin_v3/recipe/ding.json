@@ -18,8 +18,8 @@
 				"translate": "trollkin_v3.item.ding"
 			},
 			"minecraft:custom_data": {
-                "item": "ding"
-            }
+				"item": "ding"
+			}
 		}
 	}
 }

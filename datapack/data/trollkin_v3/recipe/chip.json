@@ -14,12 +14,12 @@
 		"count": 1,
 		"components": {
 			"minecraft:item_model": "trollkin_v3:chip",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.chip"
-            },
-            "minecraft:custom_data": {
-                "item": "chip"
-            }
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.chip"
+			},
+			"minecraft:custom_data": {
+				"item": "chip"
+			}
 		}
 	}
 }

@@ -14,12 +14,12 @@
 		"count": 1,
 		"components": {
 			"minecraft:item_model": "trollkin_v3:knight",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.knight"
-            },
-            "minecraft:custom_data": {
-                "item": "knight"
-            }
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.knight"
+			},
+			"minecraft:custom_data": {
+				"item": "knight"
+			}
 		}
 	},
 	"group": "hollow_knight"

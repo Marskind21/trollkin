@@ -16,12 +16,12 @@
 		"count": 1,
 		"components": {
 			"minecraft:item_model": "trollkin_v3:slot_machine",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.slot_machine"
-            },
-            "minecraft:custom_data": {
-                "item": "slot_machine"
-            }
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.slot_machine"
+			},
+			"minecraft:custom_data": {
+				"item": "slot_machine"
+			}
 		}
 	}
 }

@@ -15,13 +15,13 @@
 		"count": 1,
 		"id": "minecraft:test_block",
 		"components": {
-            "minecraft:item_model": "trollkin_v3:flower_bundle",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.flower_bundle"
-            },
-            "minecraft:custom_data": {
-                "item": "flower_bundle"
-            }
-        }
+			"minecraft:item_model": "trollkin_v3:flower_bundle",
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.flower_bundle"
+			},
+			"minecraft:custom_data": {
+				"item": "flower_bundle"
+			}
+		}
 	}
 }

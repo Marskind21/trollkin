@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "trollkin_v3:item/ding"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "trollkin_v3:item/ding"
+	}
 }

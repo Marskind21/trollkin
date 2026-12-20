@@ -1,26 +1,26 @@
 {
-    "type": "minecraft:crafting_shaped",
-    "key": {
-        "#": "minecraft:black_dye",
-        "+": "minecraft:lime_dye",
-        "-": "minecraft:paper"
-    },
-    "pattern": [
-        "+#+",
-        "#-#",
-        "+#+"
-    ],
-    "result": {
-        "count": 1,
-        "id": "minecraft:item_frame",
-        "components": {
-            "minecraft:item_model": "trollkin_v3:code",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.code"
-            },
-            "minecraft:custom_data": {
-                "item": "code"
-            },
+	"type": "minecraft:crafting_shaped",
+	"key": {
+		"#": "minecraft:black_dye",
+		"+": "minecraft:lime_dye",
+		"-": "minecraft:paper"
+	},
+	"pattern": [
+		"+#+",
+		"#-#",
+		"+#+"
+	],
+	"result": {
+		"count": 1,
+		"id": "minecraft:item_frame",
+		"components": {
+			"minecraft:item_model": "trollkin_v3:code",
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.code"
+			},
+			"minecraft:custom_data": {
+				"item": "code"
+			},
 			"minecraft:entity_data": {
 				"id":"minecraft:item_frame",
 				"Item": {
@@ -35,6 +35,6 @@
 					},
 				"Invisible": true
 			}
-        }
-    }
+		}
+	}
 }

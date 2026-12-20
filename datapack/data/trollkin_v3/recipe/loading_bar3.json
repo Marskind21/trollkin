@@ -13,14 +13,14 @@
 	"result": {
 		"id": "minecraft:test_block",
 		"components": {
-            "minecraft:item_model": "trollkin_v3:loading_bar3",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.loading_bar"
-            },
-            "minecraft:custom_data": {
-                "item": "loading_bar3"
-            }
-        }
+			"minecraft:item_model": "trollkin_v3:loading_bar3",
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.loading_bar"
+			},
+			"minecraft:custom_data": {
+				"item": "loading_bar3"
+			}
+		}
 	},
 	"group": "loading_bar"
 }

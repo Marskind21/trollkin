@@ -17,12 +17,12 @@
 		"count": 1,
 		"components": {
 			"minecraft:item_model": "trollkin_v3:hornet",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.hornet"
-            },
-            "minecraft:custom_data": {
-                "item": "hornet"
-            }
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.hornet"
+			},
+			"minecraft:custom_data": {
+				"item": "hornet"
+			}
 		}
 	},
 	"group": "hollow_knight"

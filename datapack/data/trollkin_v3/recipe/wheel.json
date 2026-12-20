@@ -21,12 +21,12 @@
 		"count": 1,
 		"components": {
 			"minecraft:item_model": "trollkin_v3:wheel",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.lucky_wheel"
-            },
-            "minecraft:custom_data": {
-                "item": "wheel"
-            }
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.lucky_wheel"
+			},
+			"minecraft:custom_data": {
+				"item": "wheel"
+			}
 		}
 	}
 }

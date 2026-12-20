@@ -14,12 +14,12 @@
 		"count": 1,
 		"components": {
 			"minecraft:item_model": "trollkin_v3:tool",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.scraping_tool"
-            },
-            "minecraft:custom_data": {
-                "item": "tool"
-            },
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.scraping_tool"
+			},
+			"minecraft:custom_data": {
+				"item": "tool"
+			},
 			"minecraft:block_transformer": "trollkin_v3:scraping_tool",
 			"minecraft:max_damage": 128,
 			"minecraft:damage": 0,

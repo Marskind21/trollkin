@@ -12,12 +12,12 @@
 		"id": "minecraft:netherite_leggings",
 		"components": {
 			"minecraft:item_model": "trollkin_v3:player_leggings",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.player_leggings"
-            },
-            "minecraft:custom_data": {
-                "item": "player_leggings"
-            },
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.player_leggings"
+			},
+			"minecraft:custom_data": {
+				"item": "player_leggings"
+			},
 			"minecraft:equippable": {
 				"slot": "legs",
 				"asset_id": "trollkin_v3:armadillo_scute"

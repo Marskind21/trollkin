@@ -1,6 +1,6 @@
 {
-    "type": "minecraft:crafting_shapeless",
-    "group": "slicedlime",
+	"type": "minecraft:crafting_shapeless",
+	"group": "slicedlime",
 	"ingredients": [
 		"minecraft:shears",
 		"minecraft:lime_dye",
@@ -12,23 +12,23 @@
 		"minecraft:lime_terracotta",
 		"minecraft:lime_glazed_terracotta"
 	],
-    "result": {
-        "count": 8,
-        "id": "minecraft:player_head",
-        "components": {
-            "minecraft:profile": {
+	"result": {
+		"count": 8,
+		"id": "minecraft:player_head",
+		"components": {
+			"minecraft:profile": {
 				"texture": "trollkin_v3:item/players/slicedlime"
 			},
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.slicedlime"
-            },
-            "minecraft:custom_data": {
-                "item": "slicedlime"
-            },
-            "minecraft:equippable": {
-                "slot": "head",
-                "equip_sound": "minecraft:entity.evoker.prepare_wololo"
-            }
-        }
-    }
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.slicedlime"
+			},
+			"minecraft:custom_data": {
+				"item": "slicedlime"
+			},
+			"minecraft:equippable": {
+				"slot": "head",
+				"equip_sound": "minecraft:entity.evoker.prepare_wololo"
+			}
+		}
+	}
 }

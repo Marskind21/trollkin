@@ -19,8 +19,8 @@
 				"translate": "trollkin_v3.item.enderleaf_clover"
 			},
 			"minecraft:custom_data": {
-                "item": "enderleaf_clover"
-            }
+				"item": "enderleaf_clover"
+			}
 		}
 	}
 }

@@ -16,12 +16,12 @@
 		"count": 9,
 		"components": {
 			"minecraft:item_model": "trollkin_v3:coins",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.coins"
-            },
-            "minecraft:custom_data": {
-                "item": "coins"
-            }
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.coins"
+			},
+			"minecraft:custom_data": {
+				"item": "coins"
+			}
 		}
 	}
 }

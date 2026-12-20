@@ -14,12 +14,12 @@
 		"id": "minecraft:totem_of_undying",
 		"components": {
 			"minecraft:item_model": "trollkin_v3:teleporter",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.teleporter"
-            },
-            "minecraft:custom_data": {
-                "item": "teleporter"
-            },
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.teleporter"
+			},
+			"minecraft:custom_data": {
+				"item": "teleporter"
+			},
 			"minecraft:block_transformer": "trollkin_v3:teleporter",
 			"minecraft:max_damage": 16,
 			"minecraft:damage": 0,

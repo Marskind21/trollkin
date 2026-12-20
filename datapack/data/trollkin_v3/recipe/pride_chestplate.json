@@ -15,12 +15,12 @@
 		"id": "minecraft:netherite_chestplate",
 		"components": {
 			"minecraft:item_model": "trollkin_v3:pride_chestplate",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.pride_chestplate"
-            },
-            "minecraft:custom_data": {
-                "item": "pride_chestplate"
-            },
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.pride_chestplate"
+			},
+			"minecraft:custom_data": {
+				"item": "pride_chestplate"
+			},
 			"minecraft:equippable": {
 				"slot": "chest",
 				"asset_id": "trollkin_v3:pride"

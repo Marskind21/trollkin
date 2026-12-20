@@ -15,7 +15,7 @@ layout(std140) uniform SamplerInfo {
 };
 
 layout(std140) uniform FogConfig {
-    float fogDensity;
+	float fogDensity;
 };
 
 layout(location = 0) out vec4 fragColor;

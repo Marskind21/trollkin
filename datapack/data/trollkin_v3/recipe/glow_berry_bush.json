@@ -13,12 +13,12 @@
 		"count": 1,
 		"components": {
 			"minecraft:item_model": "trollkin_v3:glow_berry_bush",
-            "minecraft:item_name": {
-                "translate": "trollkin_v3.item.glow_berry_bush"
-            },
-            "minecraft:custom_data": {
-                "item": "glow_berry_bush"
-            }
+			"minecraft:item_name": {
+				"translate": "trollkin_v3.item.glow_berry_bush"
+			},
+			"minecraft:custom_data": {
+				"item": "glow_berry_bush"
+			}
 		}
 	}
 }
