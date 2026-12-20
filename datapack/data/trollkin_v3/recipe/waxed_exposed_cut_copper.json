@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"minecraft:waxed_exposed_copper_golem_statue"
+	],
+	"result": "minecraft:waxed_exposed_cut_copper",
+	"category": "building",
+	"group": "waxed_exposed_cut_copper"
+}

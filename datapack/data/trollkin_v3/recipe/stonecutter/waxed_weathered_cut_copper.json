@@ -1,0 +1,5 @@
+{
+	"type": "minecraft:stonecutting",
+	"ingredient": "minecraft:waxed_weathered_copper_golem_statue",
+	"result": "minecraft:waxed_weathered_cut_copper"
+}

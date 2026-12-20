@@ -1,0 +1,5 @@
+{
+	"type": "minecraft:stonecutting",
+	"ingredient": "minecraft:copper_golem_statue",
+	"result": "minecraft:cut_copper"
+}

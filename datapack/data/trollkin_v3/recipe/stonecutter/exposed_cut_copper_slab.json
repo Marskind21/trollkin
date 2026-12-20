@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"ingredient": "minecraft:exposed_copper_golem_statue",
+	"result": {
+		"id": "minecraft:exposed_cut_copper_slab",
+		"count": 2
+	}
+}

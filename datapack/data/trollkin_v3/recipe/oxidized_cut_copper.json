@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"minecraft:oxidized_copper_golem_statue"
+	],
+	"result": "minecraft:oxidized_cut_copper",
+	"category": "building",
+	"group": "oxidized_cut_copper"
+}
