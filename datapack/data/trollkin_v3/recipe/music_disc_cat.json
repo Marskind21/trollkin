@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"#trollkin_v3:black_music_disc",
+		"minecraft:green_dye"
+	],
+	"result": "minecraft:music_disc_cat"
+}

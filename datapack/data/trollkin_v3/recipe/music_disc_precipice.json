@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"key": {
+		"1": "minecraft:stone",
+		"2": "minecraft:cut_copper_slab",
+		"3": "minecraft:oxidized_cut_copper_slab"
+	},
+	"pattern": [
+		"213",
+		"1 1",
+		"213"
+	],
+	"result": "minecraft:music_disc_precipice"
+}

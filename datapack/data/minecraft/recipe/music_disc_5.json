@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"key": {
+		"#": "minecraft:disc_fragment_5"
+	},
+	"pattern": [
+		"###",
+		"###",
+		"###"
+	],
+	"result": "minecraft:music_disc_5",
+	"group": "music_disc_5"
+}

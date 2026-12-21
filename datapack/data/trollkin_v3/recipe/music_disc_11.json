@@ -1,0 +1,7 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"minecraft:music_disc_stal"
+	],
+	"result": "minecraft:music_disc_11"
+}

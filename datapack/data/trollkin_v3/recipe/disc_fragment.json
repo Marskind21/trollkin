@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"key": {
+		"1": "minecraft:echo_shard",
+		"2": "minecraft:resin_clump",
+		"3": "minecraft:black_dye"
+	},
+	"pattern": [
+		"32 ",
+		"222",
+		" 21"
+	],
+	"result": "minecraft:disc_fragment_5"
+}

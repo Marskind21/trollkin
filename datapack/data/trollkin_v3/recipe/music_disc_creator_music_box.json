@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"key": {
+		"1": "minecraft:chiseled_copper",
+		"2": "minecraft:gold_ingot"
+	},
+	"pattern": [
+		" 1 ",
+		"121",
+		" 1 "
+	],
+	"result": "minecraft:music_disc_creator_music_box"
+}

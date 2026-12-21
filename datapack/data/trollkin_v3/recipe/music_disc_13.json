@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"key": {
+		"1": "#trollkin_v3:black_music_disc",
+		"2": "minecraft:yellow_dye",
+		"3": "minecraft:white_dye"
+	},
+	"pattern": [
+		"2  ",
+		" 1 ",
+		"  3"
+	],
+	"result": "minecraft:music_disc_13"
+}
