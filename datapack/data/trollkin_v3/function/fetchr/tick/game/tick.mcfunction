@@ -55,3 +55,6 @@ execute as @e[type=#trollkin_v3:health/32] run function trollkin_v3:rescale/mob_
 execute as @e[type=#trollkin_v3:health/40] run function trollkin_v3:rescale/mob_40
 execute as @e[type=#trollkin_v3:health/100] run function trollkin_v3:rescale/mob_100
 execute as @e[type=#trollkin_v3:health/500] run function trollkin_v3:rescale/mob_500
+
+#player_ghosts
+execute as @e[type=minecraft:mannequin,tag=trollkin_v3.player_ghost] at @s run function trollkin_v3:player_ghosts/teleport

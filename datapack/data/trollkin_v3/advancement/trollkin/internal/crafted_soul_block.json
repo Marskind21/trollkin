@@ -1,0 +1,17 @@
+{
+	"parent": "trollkin_v3:trollkin/root",
+	"criteria": {
+		"sand": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": [
+					"trollkin_v3:soul_sand",
+					"trollkin_v3:soul_soil"
+				]
+			}
+		}
+	},
+	"rewards": {
+		"function": "trollkin_v3:player_ghosts/summon"
+	}
+}
