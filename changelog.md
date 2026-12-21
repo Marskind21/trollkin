@@ -1,16 +1,51 @@
-# Trollkin V3.6.2
+# Trollkin V3.7
+
+## Compatibility
+- Fetchr 5.4 Beta 3
+- Minecraft Java 26.3 Pre-Release 2
 
 ## Changelog:
 
 - added a message with links to my discord and the GitHub issue page, when loading into the Fetchr world
 - swapped the axe and sword recipies back
 - changed loottable for scraping netherrack (7/20 for quartz; 5/20 for 1-4 gold nuggets; 4/20 for rotten flesh; 4/20 for netherite scrap)
+- added a new interaction with the Interdimensonal Teleporter: it can now be used on pumpkins, Trollkins and Trollkin Lanterns.
+  - This interaction is also hinted by a new achievement.
+
+### New Recipes:
+
+- Music Disc - Pigstep: 4 netherrack + 1 gold ingot
+- Music Disc - Bounce: Any "normal looking" music disc + 1 sulfur powder + 3 polished sulfur slabs
+- Music Disc - Creator (Music Box): 4 chiseled copper + 1 gold ingot
+- Music Disc - Creator: 4 oxidized chiseled copper + 1 gold ingot
+- Music Disc - Precipice: 4 stone + 2 cut copper slabs + 2 oxidized cut copper slabs
+- Music Disc - Relic: 4 terracotta + 1 diamond
+- Music Disc - stal: Any "normal looking" music disc + 1 black dye
+- Music Disc - 11: Music Disc - Stal
+- Music Disc - 5: Music Disc 11 + 4 disc fragments
+- Music Disc - otherside: Any "normal looking" music disc + 1 light blue dye + 1 lime dye
+- Music Disc - 13: Any "normal looking music disc + 1 yellow dye + 1 white dye
+- Music Disc - cat: Any "normal looking music disc + 1 green dye
+- Music Disc - blocks: Any "normal looking music disc + 1 orange dye
+- Music Disc - chirp: Any "normal looking music disc + 1 red dye
+- Music Disc - far: Any "normal looking music disc + 1 lime dye
+- Music Disc - mall: Any "normal looking music disc + 1 purple dye
+- Music Disc - mellohi: Any "normal looking music disc + 1 magenta dye + 1 white dye
+- Music Disc - strad: Any "normal looking music disc + 1 whity dye
+- Music Disc - ward: Any "normal looking music disc + 1 green dye + 1 lime dye
+- Music Disc - wait: Any "normal looking music disc + 1 light blue dye
+- Enchanted Book (Silk Touch): 1 book + 4 string + 4 lapis lazuli
+- Echo Shard: 1 amethyst shard + 4 sculk
+- Disc Fragment: 1 echo shard + 5 resin clumps + 1 black dye
+- Copper golem statues can be crafted into cut copper (while keeping oxidation and waxing states)
+- Copper golem statues can be stonecut into cut copper, cut copper stairs, 2 cut copper slabs, chiseled copper (while keeping oxidation and waxing states)
 
 ### Rebalancing:
 
 - netherstar recipe is now cheaper and shows a warning.
 - skeleton skull recipe now gives you 4 skulls instead of 1.
 - soul sand and soul soil recipes now give 6 blocks instead of 4.
+- every type of sand (or a mixture of multiple types) can be used to craft soul sand.
 - sulfur cube bucket now only requiers a sulfur block and a slime ball instead of potent sulfur and slime block.
 - sulfur spike recipe now gives 2 spikes instead of 1.
 - wither skeleton skull recipe now only requires 4 of any coal (coal or charcoal) instead of 8 coal.
