@@ -46,6 +46,7 @@
 - skeleton skull recipe now gives you 4 skulls instead of 1.
 - soul sand and soul soil recipes now give 6 blocks instead of 4.
 - every type of sand (or a mixture of multiple types) can be used to craft soul sand.
+- every type of dirt (or a mixture of multiple types) can be used to craft soul soil.
 - sulfur cube bucket now only requiers a sulfur block and a slime ball instead of potent sulfur and slime block.
 - sulfur spike recipe now gives 2 spikes instead of 1.
 - wither skeleton skull recipe now only requires 4 of any coal (coal or charcoal) instead of 8 coal.
