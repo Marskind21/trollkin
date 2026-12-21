@@ -49,6 +49,9 @@ data modify storage fetchr:registries categories append value {id:"trollkin_v3:p
 data modify storage fetchr:registries categories append value {id:"trollkin_v3:trollkin",name:{translate:"trollkin_v3.category.trollkin"},tags:["trollkin_v3:default"]}
 data modify storage fetchr:registries categories append value {id:"trollkin_v3:sulfur",name:{translate:"trollkin_v3.category.sulfur"},tags:["trollkin_v3:default"]}
 data modify storage fetchr:registries categories append value {id:"trollkin_v3:ancient_seeds",name:{translate:"trollkin_v3.category.ancient_seeds"},tags:["trollkin_v3:default"]}
+data modify storage fetchr:registries categories append value {id:"trollkin_v3:creeper_discs",name:{translate:"trollkin_v3.category.creeper_discs"},tags:["trollkin_v3:default"]}
+data modify storage fetchr:registries categories append value {id:"trollkin_v3:craftable_discs",name:{translate:"trollkin_v3.category.craftable_discs"},tags:["trollkin_v3:default"]}
+data modify storage fetchr:registries categories append value {id:"trollkin_v3:deep_dark_disc",name:{translate:"trollkin_v3.category.deep_dark_disc"},tags:["trollkin_v3:default"]}
 
 #2d-items
 #0001
@@ -267,7 +270,51 @@ data modify storage fetchr:registries items append value {id:"trollkin_v3:pride_
 data modify storage fetchr:registries items append value {id:"trollkin_v3:pride_boots",item:{id:"minecraft:netherite_boots",components:{"minecraft:item_model":"trollkin_v3:pride_boots","minecraft:equippable":{"slot":"feet","asset_id":"trollkin_v3:pride"}}},item_tests:[{type:"fetchr:predicate",id:"minecraft:custom_data",predicate:{item:"pride_boots"}}],translation:"trollkin_v3.item.pride_boots",icon:"006b",categories:["trollkin_v3:pride"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
 #006c
 data modify storage fetchr:registries items append value {id:"trollkin_v3:pride_token",item:{id:"minecraft:phantom_membrane",components:{"minecraft:item_model":"trollkin_v3:pride_token","minecraft:max_stack_size":1}},item_tests:[{type:"fetchr:predicate",id:"minecraft:custom_data",predicate:{item:"pride_token"}}],translation:"trollkin_v3.item.pride_token",icon:"006c",categories:["trollkin_v3:pride"],weight:12,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
-#006d ...
+#006d
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_5",item:{id:"minecraft:music_disc_5"},translation:"item.minecraft.music_disc_5",icon:"006d",categories:["trollkin_v3:craftable_discs","trollkin_v3:deep_dark_disc"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#006e
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_11",item:{id:"minecraft:music_disc_11"},translation:"item.minecraft.music_disc_11",icon:"006e",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#006f
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_13",item:{id:"minecraft:music_disc_13"},translation:"item.minecraft.music_disc_13",icon:"006f",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0070
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_blocks",item:{id:"minecraft:music_disc_blocks"},translation:"item.minecraft.music_disc_blocks",icon:"0070",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0071
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_bounce",item:{id:"minecraft:music_disc_bounce"},translation:"item.minecraft.music_disc_bounce",icon:"0071",categories:["trollkin_v3:craftable_discs"],weight:5,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0072
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_cat",item:{id:"minecraft:music_disc_cat"},translation:"item.minecraft.music_disc_cat",icon:"0072",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0073
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_chirp",item:{id:"minecraft:music_disc_chirp"},translation:"item.minecraft.music_disc_chirp",icon:"0073",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0074
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_creator",item:{id:"minecraft:music_disc_creator"},translation:"item.minecraft.music_disc_creator",icon:"0074",categories:["trollkin_v3:craftable_discs"],weight:5,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0075
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_creator_music_box",item:{id:"minecraft:music_disc_creator_music_box"},translation:"item.minecraft.music_disc_creator_music_box",icon:"0075",categories:["trollkin_v3:craftable_discs"],weight:5,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0076
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_far",item:{id:"minecraft:music_disc_far"},translation:"item.minecraft.music_disc_far",icon:"0076",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0077
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_mall",item:{id:"minecraft:music_disc_mall"},translation:"item.minecraft.music_disc_mall",icon:"0077",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0078
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_mellohi",item:{id:"minecraft:music_disc_mellohi"},translation:"item.minecraft.music_disc_mellohi",icon:"0078",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0079
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_otherside",item:{id:"minecraft:music_disc_otherside"},translation:"item.minecraft.music_disc_otherside",icon:"0079",categories:["trollkin_v3:craftable_discs"],weight:5,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#007a
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_pigstep",item:{id:"minecraft:music_disc_pigstep"},translation:"item.minecraft.music_disc_pigstep",icon:"007a",categories:["trollkin_v3:craftable_discs"],weight:5,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#007b
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_precipice",item:{id:"minecraft:music_disc_precipice"},translation:"item.minecraft.music_disc_precipice",icon:"007b",categories:["trollkin_v3:craftable_discs"],weight:5,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#007c
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_relic",item:{id:"minecraft:music_disc_relic"},translation:"item.minecraft.music_disc_relic",icon:"007c",categories:["trollkin_v3:craftable_discs"],weight:5,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#007d
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_stal",item:{id:"minecraft:music_disc_stal"},translation:"item.minecraft.music_disc_stal",icon:"007d",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#007e
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_strad",item:{id:"minecraft:music_disc_strad"},translation:"item.minecraft.music_disc_strad",icon:"007e",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#007f
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_wait",item:{id:"minecraft:music_disc_wait"},translation:"item.minecraft.music_disc_wait",icon:"007f",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0080
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_ward",item:{id:"minecraft:music_disc_ward"},translation:"item.minecraft.music_disc_ward",icon:"0080",categories:["trollkin_v3:creeper_discs"],weight:1,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0081
+data modify storage fetchr:registries items append value {id:"trollkin_v3:disc_fragment_5",item:{id:"minecraft:disc_fragment_5"},translation:"item.minecraft.disc_fragment_5",icon:"0081",categories:["trollkin_v3:deep_dark_disc"],weight:4,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+#0082
+data modify storage fetchr:registries items append value {id:"trollkin_v3:echo_shard",item:{id:"minecraft:echo_shard"},translation:"item.minecraft.echo_shard",icon:"0082",categories:["trollkin_v3:deep_dark_disc"],weight:8,icon_font:{actionbar:["trollkin_v3:line1","trollkin_v3:line2","trollkin_v3:line3","trollkin_v3:line4","trollkin_v3:line5"]}}
+
 
 #3d-items
 #0100

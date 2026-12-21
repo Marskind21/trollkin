@@ -40,6 +40,17 @@
 - Copper golem statues can be crafted into cut copper (while keeping oxidation and waxing states)
 - Copper golem statues can be stonecut into cut copper, cut copper stairs, 2 cut copper slabs, chiseled copper (while keeping oxidation and waxing states)
 
+### New Categories:
+
+- Creeper Discs:
+  - All discs that can be dropped when a skeleton kills a creeper (all with equal weight of 1)
+- Craftable Discs:
+  - All discs that now have a recipe except for the discs in the Creeper Discs category (all with a weight of 5 except for Music Disc - 5 with a weight of 1)
+- Deep Dark & Disc:
+  - Echo Shard (with a weight of 8)
+  - Disc Fragment (with a weight of 4)
+  - Music Disc - 5 (with a weight of 1)
+
 ### Rebalancing:
 
 - netherstar recipe is now cheaper and shows a warning.
